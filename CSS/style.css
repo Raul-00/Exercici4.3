@@ -1,0 +1,21 @@
+
+let nota = parseFloat(prompt("Introdueix la nota (0-10):"));
+
+
+let qualificacio = "";
+
+
+if (nota >= 0  nota < 5) {
+    qualificacio = "SUSPÈS";
+} else if (nota >= 5  nota < 6) {
+    qualificacio = "SUFICIENT";
+} else if (nota >= 6  nota < 7) {
+    qualificacio = "BÉ";
+} else if (nota >= 7  nota < 9) {
+    qualificacio = "NOTABLE";
+} else if (nota >= 9  nota <= 10) {
+    qualificacio = "EXCEL·LENT";
+} else {
+    qualificacio = "Nota invàlida";
+}
+
